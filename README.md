@@ -51,10 +51,8 @@ npm install   # 首次运行需要
 npm start    # 或 node server.js
 ```
 
-### 访问地址
-- 工作资源：http://localhost:3000/work.html
-- PM 面经：http://localhost:3000/interview.html
-- 首页：http://localhost:3000/
+### 在线访问地址
+- 首页：https://xiaoyu177.github.io/luoen-tools/
 
 ## 工作资源实时更新
 
