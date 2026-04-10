@@ -1,0 +1,13 @@
+{
+  "name": "efficiency-hub",
+  "version": "1.0.0",
+  "description": "效率集合 · 工作资源导航站",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
